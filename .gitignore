@@ -1,0 +1,5 @@
+make-minecraft-01-kit/
+make-minecraft-01-kit.tar.gz
+out/
+.tmp/
+node_modules/
